@@ -1,0 +1,61 @@
+{
+  "level": 7,
+  "score": 1695,
+  "high_score": 1695,
+  "coins": 170,
+  "found_words": [],
+  "extra_words_found": [],
+  "current_level": 2,
+  "unlocked_level": 2,
+  "completed_levels": [
+    1
+  ],
+  "level_progress": {
+    "2": {
+      "found_puzzle": [
+        "ear"
+      ],
+      "found_extra": [
+        "her"
+      ],
+      "reveals": {
+        "heart": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "earth": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "hear": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "heat": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "ear": [
+          true,
+          true,
+          true
+        ],
+        "art": [
+          false,
+          false,
+          false
+        ]
+      }
+    }
+  }
+}
